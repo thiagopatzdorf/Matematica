@@ -1,0 +1,55 @@
+{
+ "format": "covering-code/v1",
+ "q": 7,
+ "n": 8,
+ "R": 3,
+ "M": 1715,
+ "digit_convention": "word text s[0]..s[n-1]; integer w = sum_k s[k]*q^k; digit k = (w // q^k) % q",
+ "linear_base": {
+  "k": 3,
+  "generator": [
+   "60423100",
+   "33115010",
+   "36515001"
+  ],
+  "info_columns": [
+   5,
+   6,
+   7
+  ],
+  "parity_check": [
+   "10000144",
+   "01000041",
+   "00100362",
+   "00010566",
+   "00001422"
+  ],
+  "check_columns": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coset_syndromes": [
+   "04001",
+   "24026",
+   "34064",
+   "44015",
+   "54053"
+  ]
+ },
+ "subcode_cosets": [],
+ "patch_words": [],
+ "provenance": {
+  "generator": "construção de Will Mitchell: 5 classes laterais de um código linear [8,3]_7 (geradores 00100513, 01000531, 10054545; translações 00001123, 00014436, 00023204, 00056042, 00065510), achadas por busca própria em C sobre códigos [8,3] e cinco translações, segundo a issue",
+  "commit": null,
+  "seed": 1,
+  "command": null,
+  "date": "2026-12-06",
+  "agent": "Will Mitchell (GitHub StartupBros, ORCID 0009-0004-3012-3041)",
+  "repo_commit": null,
+  "notes": "O construtor em C não foi publicado (a issue #132 cita semente 1 e orçamento de 1.000 s de CPU); sem o programa não há comando. A lista é reproduzível dos geradores e das translações e foi conferida aqui pelo tools/verify."
+ },
+ "canonical_sha256": "9bcd085449da306cd05aaa989b5a1304a9a5610fcafdc4fde8d66fbb36b884bd"
+}

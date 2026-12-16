@@ -1,0 +1,47 @@
+{
+ "format": "covering-code/v1",
+ "q": 8,
+ "n": 9,
+ "R": 4,
+ "M": 2560,
+ "digit_convention": "word text s[0]..s[n-1]; integer w = sum_k s[k]*q^k; digit k = (w // q^k) % q",
+ "group": "xor",
+ "subcode_cosets": [
+  {
+   "generators": [
+    "001123000",
+    "004437000",
+    "010132000",
+    "022022000",
+    "042635000",
+    "100111110",
+    "200222220",
+    "402602440"
+   ],
+   "reps": [
+    "000100000",
+    "000111000",
+    "000322570",
+    "000455720",
+    "000677250",
+    "002164570",
+    "002257000",
+    "002346000",
+    "002431250",
+    "002613720"
+   ]
+  }
+ ],
+ "patch_words": [],
+ "provenance": {
+  "generator": "derivado do código de K8(8,3) ≤ 2560 (issue #134) pela regra K_q(n+1,R+1) ≤ K_q(n,R): o dígito 0 acrescentado ao fim de cada palavra; corolário da própria issue",
+  "commit": null,
+  "seed": null,
+  "command": "sed 's/$/0/' data/codes/q8_n8_R3_M2560.txt > data/codes/q8_n9_R4_M2560.txt",
+  "date": "2026-12-06",
+  "agent": "Will Mitchell (GitHub StartupBros, ORCID 0009-0004-3012-3041)",
+  "repo_commit": null,
+  "notes": "Construção determinística (sem semente) a partir do código de K8(8,3) ≤ 2560; o crédito e a busca de origem são os do registro P-ext-8-8-3-2560."
+ },
+ "canonical_sha256": "3e2fa135503079ec49f690d7db0adfad25ad9cb6584bf998be1b44bb38efd477"
+}

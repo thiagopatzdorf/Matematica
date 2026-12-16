@@ -8,9 +8,9 @@
   "enunciado_formal": "Syn.K7_8_3_le_1887_syn",
   "estado": "certificado",
   "melhor_conhecido": {
-    "valor": 2337,
-    "fonte": "keri_2011",
-    "ref": "Kéri 2011 (tabelas, http://old.sztaki.hu/~keri/codes/)"
+    "valor": 1715,
+    "fonte": "contribuicao_externa",
+    "ref": "contribuição externa (issue neste repositório; código conferido pelo tools/verify)"
   },
   "nosso": {
     "valor": 1887,

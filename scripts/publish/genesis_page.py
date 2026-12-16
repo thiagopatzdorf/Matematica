@@ -29,6 +29,7 @@ ROTULO_FONTE = {
     "marosi_2026": "Marosi 2026",
     "florath_lean": "Florath (Lean)",
     "literatura_pos_keri": "post-Kéri literature",
+    "contribuicao_externa": "external contribution",
 }
 
 CSS = """:root{--bg:#05060A;--ink:#F6FDFF;--mut:rgba(246,253,255,.64);--dim:rgba(246,253,255,.42);--line:rgba(246,253,255,.10);--card:rgba(246,253,255,.035);--brand:#35C6F4;color-scheme:dark}

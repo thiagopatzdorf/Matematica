@@ -89,11 +89,11 @@ The block below is generated from `ledger/cells.json` and is not edited by hand.
 | `K_q(n,R)` cells in the ledger (q from 2 to 21) | **1145** |
 | exact (lower bound = upper bound) | **524** |
 | open | **621** |
-| upper bounds that are Lean kernel theorems (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **700** of 1145 (579 + 121) |
+| upper bounds that are Lean kernel theorems (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **694** of 1145 (575 + 119) |
 | lower bounds by state (almost all inherited from the literature) | CLAIMED 894 · CERTIFICATE_VERIFIED 5 · FORMALIZED 246 |
 | exact values closed here (the published interval was open) | **5** (1 with both bounds in the kernel; 4 with the lower bound by a verified certificate outside Lean) |
-| cells with our own Lean theorem | **110** (12 below the best published upper bound we found) |
-| explicit codes in `data/codes/` | **45** (all pass the official C verifier, `tools/verify/check_all.sh`, in CI); 38 are the current witness of a ledger bound, sha256 checked |
+| cells with our own Lean theorem | **110** (11 below the best published upper bound we found) |
+| explicit codes in `data/codes/` | **52** (all pass the official C verifier, `tools/verify/check_all.sh`, in CI); 38 are the current witness of a ledger bound, sha256 checked |
 
 Version 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · ledger updated on 2026-10-07. Lower bounds are, in general, **not** in Lean: only 246 of them are kernel theorems.
 
@@ -110,7 +110,6 @@ Cells with a result of our own: our Lean theorem or a lower bound by verified ce
 | `K_4(7,4)` | 9–10 | **= 10** | CERTIFICATE_VERIFIED | WITNESS_CHECKED | [FIBRAS_RAIO_GERAL](docs/exatos/FIBRAS_RAIO_GERAL.md) · [code](data/codes/q4_n7_R4_M10.txt) |
 | `K_5(10,4)` | 177–875 | 177–**625** (−28.6%) | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringKernel.K5_10_4_le_625_kernel` · [code](data/codes/q5_n10_R4_M625.txt) |
 | `K_7(9,4)` | 264–1475 | 264–**1134** (−23.1%) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_9_4_le_1134_syn` · [code](data/codes/q7_n9_R4_M1134.txt) |
-| `K_7(8,3)` | 471–2337 | 471–**1887** (−19.3%) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_8_3_le_1887_syn` · [code](data/codes/q7_n8_R3_M1887.txt) |
 | `K_7(10,4)` | 1007–6517 | 1007–**5607** (−14.0%) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_10_4_le_5607_syn` · [code](data/codes/q7_n10_R4_M5607.txt) |
 | `K_5(9,5)` | 19–55 | 19–**50** (−9.1%) | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringKernel.K5_9_5_le_50_kernel` · [code](data/codes/q5_n9_R5_M50.txt) |
 | `K_5(11,4)` | 546–3125 | 546–**2875** (−8.0%) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K5_11_4_le_2875_syn` · [code](data/codes/q5_n11_R4_M2875.txt) |
@@ -143,6 +142,7 @@ Cells with a result of our own: our Lean theorem or a lower bound by verified ce
 | `K_6(10,6)` | 25–72 | 25–72 | CLAIMED | FORMALIZED | `CoveringLit.K6_10_6_le_72` |
 | `K_7(5,2)` | 55–97 | 55–97 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K7_5_2_le_97` · [code](data/codes/q7_n5_R2_M97.txt) |
 | `K_7(7,5)` | = 11 | **= 11** | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K7_7_5_le_11` · [code](data/codes/q7_n7_R5_M11.txt) |
+| `K_7(8,3)` | 471–1715 | 471–1715 | CLAIMED | WITNESS_CHECKED | [code](data/codes/q7_n8_R3_M1715.txt) |
 | `K_7(9,6)` | 17–37 | 17–37 | CLAIMED | FORMALIZED | `CoveringLit.K7_9_6_le_37` |
 | `K_8(5,2)` | 83–128 | 83–128 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K8_5_2_le_128` · [code](data/codes/q8_n5_R2_M128.txt) |
 | `K_8(7,4)` | 37–92 | 37–92 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K8_7_4_le_92` · [code](data/codes/q8_n7_R4_M92.txt) |

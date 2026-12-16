@@ -91,11 +91,11 @@ Le bloc ci-dessous est généré à partir de `ledger/cells.json` et ne se modif
 | cellules `K_q(n,R)` dans le registre (q de 2 à 21) | **1145** |
 | exactes (borne inférieure = borne supérieure) | **524** |
 | ouvertes | **621** |
-| bornes supérieures qui sont des théorèmes du noyau de Lean (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **700** sur 1145 (579 + 121) |
+| bornes supérieures qui sont des théorèmes du noyau de Lean (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **694** sur 1145 (575 + 119) |
 | bornes inférieures par état (presque toutes héritées de la littérature) | CLAIMED 894 · CERTIFICATE_VERIFIED 5 · FORMALIZED 246 |
 | valeurs exactes établies ici (l'intervalle publié était ouvert) | **5** (1 avec les deux bornes dans le noyau ; 4 avec la borne inférieure par certificat vérifié hors de Lean) |
-| cellules avec un théorème Lean à nous | **110** (12 sous la meilleure borne supérieure publiée que nous avons trouvée) |
-| codes explicites dans `data/codes/` | **45** (tous passent le vérificateur C officiel, `tools/verify/check_all.sh`, en CI) ; 38 sont le témoin actuel d'une borne du registre, sha256 vérifié |
+| cellules avec un théorème Lean à nous | **110** (11 sous la meilleure borne supérieure publiée que nous avons trouvée) |
+| codes explicites dans `data/codes/` | **52** (tous passent le vérificateur C officiel, `tools/verify/check_all.sh`, en CI) ; 38 sont le témoin actuel d'une borne du registre, sha256 vérifié |
 
 Version 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · registre mis à jour le 2026-10-07. Les bornes inférieures ne sont **pas**, en général, dans Lean : seules 246 d'entre elles sont des théorèmes du noyau.
 
@@ -112,7 +112,6 @@ Cellules avec un résultat à nous : théorème Lean ou borne inférieure par ce
 | `K_4(7,4)` | 9–10 | **= 10** | CERTIFICATE_VERIFIED | WITNESS_CHECKED | [FIBRAS_RAIO_GERAL](docs/exatos/FIBRAS_RAIO_GERAL.md) · [code](data/codes/q4_n7_R4_M10.txt) |
 | `K_5(10,4)` | 177–875 | 177–**625** (−28,6 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringKernel.K5_10_4_le_625_kernel` · [code](data/codes/q5_n10_R4_M625.txt) |
 | `K_7(9,4)` | 264–1475 | 264–**1134** (−23,1 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_9_4_le_1134_syn` · [code](data/codes/q7_n9_R4_M1134.txt) |
-| `K_7(8,3)` | 471–2337 | 471–**1887** (−19,3 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_8_3_le_1887_syn` · [code](data/codes/q7_n8_R3_M1887.txt) |
 | `K_7(10,4)` | 1007–6517 | 1007–**5607** (−14,0 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_10_4_le_5607_syn` · [code](data/codes/q7_n10_R4_M5607.txt) |
 | `K_5(9,5)` | 19–55 | 19–**50** (−9,1 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringKernel.K5_9_5_le_50_kernel` · [code](data/codes/q5_n9_R5_M50.txt) |
 | `K_5(11,4)` | 546–3125 | 546–**2875** (−8,0 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K5_11_4_le_2875_syn` · [code](data/codes/q5_n11_R4_M2875.txt) |
@@ -145,6 +144,7 @@ Cellules avec un résultat à nous : théorème Lean ou borne inférieure par ce
 | `K_6(10,6)` | 25–72 | 25–72 | CLAIMED | FORMALIZED | `CoveringLit.K6_10_6_le_72` |
 | `K_7(5,2)` | 55–97 | 55–97 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K7_5_2_le_97` · [code](data/codes/q7_n5_R2_M97.txt) |
 | `K_7(7,5)` | = 11 | **= 11** | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K7_7_5_le_11` · [code](data/codes/q7_n7_R5_M11.txt) |
+| `K_7(8,3)` | 471–1715 | 471–1715 | CLAIMED | WITNESS_CHECKED | [code](data/codes/q7_n8_R3_M1715.txt) |
 | `K_7(9,6)` | 17–37 | 17–37 | CLAIMED | FORMALIZED | `CoveringLit.K7_9_6_le_37` |
 | `K_8(5,2)` | 83–128 | 83–128 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K8_5_2_le_128` · [code](data/codes/q8_n5_R2_M128.txt) |
 | `K_8(7,4)` | 37–92 | 37–92 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K8_7_4_le_92` · [code](data/codes/q8_n7_R4_M92.txt) |

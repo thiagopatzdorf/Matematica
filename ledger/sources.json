@@ -25,5 +25,110 @@
       "post_keri_table": "reference-data/post-keri/non_mixed_covering_codes.csv"
     },
     "nota": "Tabela gerada do banco Lean do Florath (arXiv:2606.09600): cotas PROVADAS em Lean, em geral mais fracas que a literatura; entram como fonte e contam para o melhor valor só quando são melhores. post-keri/non_mixed_covering_codes.csv é a compilação de literatura pós-Kéri mantida pelo Florath (em 2026-10-02 só acrescenta 4 inferiores binárias de Wu–Chen 2024); entra como fonte 'literatura_pos_keri'."
+  },
+  "contribuicoes_externas": {
+    "descricao": "Cotas superiores enviadas por pessoas de fora como issue deste repositório, com o código em data/codes/ conferido aqui pelo tools/verify (check_all.sh). O crédito é de quem enviou, não nosso: o build.py as lê como fonte publicada 'contribuicao_externa' (holder 'published', estado WITNESS_CHECKED) e, no empate, qualquer fonte da literatura leva o crédito. Cada cota tem registro em provenance.json (P-ext-*).",
+    "will_mitchell": {
+      "autor": "Will Mitchell",
+      "github": "StartupBros",
+      "x": "@startupbros",
+      "orcid": "0009-0004-3012-3041",
+      "doi": "10.5281/zenodo.24908140",
+      "lido_em": "2026-12-16",
+      "cotas": [
+        {
+          "celula": "K9(9,4)",
+          "q": 9,
+          "n": 9,
+          "R": 4,
+          "lado": "ub",
+          "valor": 4374,
+          "issue": 129,
+          "data": "2026-12-03",
+          "codigo": "data/codes/q9_n9_R4_M4374.txt",
+          "sha256": "e234e5b9cd6aedc3f1d274a87682d888ecd204d22a955252e4ba9fb924bf9c1e",
+          "proveniencia": "P-ext-9-9-4-4374"
+        },
+        {
+          "celula": "K7(7,3)",
+          "q": 7,
+          "n": 7,
+          "R": 3,
+          "lado": "ub",
+          "valor": 337,
+          "issue": 131,
+          "data": "2026-12-06",
+          "codigo": "data/codes/q7_n7_R3_M337.txt",
+          "sha256": "465ee900607261dabf323f2164c5ae5a2a4b3d28fba877514abf1cbe1e8101ec",
+          "proveniencia": "P-ext-7-7-3-337"
+        },
+        {
+          "celula": "K7(8,3)",
+          "q": 7,
+          "n": 8,
+          "R": 3,
+          "lado": "ub",
+          "valor": 1715,
+          "issue": 132,
+          "data": "2026-12-06",
+          "codigo": "data/codes/q7_n8_R3_M1715.txt",
+          "sha256": "9bcd085449da306cd05aaa989b5a1304a9a5610fcafdc4fde8d66fbb36b884bd",
+          "proveniencia": "P-ext-7-8-3-1715"
+        },
+        {
+          "celula": "K7(9,2)",
+          "q": 7,
+          "n": 9,
+          "R": 2,
+          "lado": "ub",
+          "valor": 77518,
+          "issue": 133,
+          "data": "2026-12-06",
+          "codigo": "data/codes/q7_n9_R2_M77518.txt",
+          "sha256": "4276f51585f7d4727b52ccb78a7dd8e8b23bb8df10f72caaa829599319d52c0e",
+          "proveniencia": "P-ext-7-9-2-77518"
+        },
+        {
+          "celula": "K8(8,3)",
+          "q": 8,
+          "n": 8,
+          "R": 3,
+          "lado": "ub",
+          "valor": 2560,
+          "issue": 134,
+          "data": "2026-12-06",
+          "codigo": "data/codes/q8_n8_R3_M2560.txt",
+          "sha256": "603b2eac42a92445cee96c069ae72ac930ab9f1c05c9dc735521f27739358f40",
+          "proveniencia": "P-ext-8-8-3-2560"
+        },
+        {
+          "celula": "K8(9,4)",
+          "q": 8,
+          "n": 9,
+          "R": 4,
+          "lado": "ub",
+          "valor": 2560,
+          "issue": 134,
+          "data": "2026-12-06",
+          "codigo": "data/codes/q8_n9_R4_M2560.txt",
+          "sha256": "3e2fa135503079ec49f690d7db0adfad25ad9cb6584bf998be1b44bb38efd477",
+          "proveniencia": "P-ext-8-9-4-2560",
+          "derivado_de": "K8(8,3) ≤ 2560 pela regra K(n+1,R+1) ≤ K(n,R)"
+        },
+        {
+          "celula": "K9(8,3)",
+          "q": 9,
+          "n": 8,
+          "R": 3,
+          "lado": "ub",
+          "valor": 4689,
+          "issue": 135,
+          "data": "2026-12-06",
+          "codigo": "data/codes/q9_n8_R3_M4689.txt",
+          "sha256": "8c64ca9ff4a73af65c28fccc5a90f1b24275aa87e009ecc348b127dc46348aac",
+          "proveniencia": "P-ext-9-8-3-4689"
+        }
+      ]
+    }
   }
 }

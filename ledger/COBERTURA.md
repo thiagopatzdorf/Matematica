@@ -11,7 +11,7 @@ Total: 1145 células; exatas (inferior = superior): 524; exatas com as duas cota
 
 | lado | CLAIMED | WITNESS_CHECKED | CERTIFICATE_VERIFIED | FORMALIZED | INDEPENDENTLY_REPRODUCED |
 |---|---:|---:|---:|---:|---:|
-| ub | 444 | 1 | 0 | 579 | 121 |
+| ub | 443 | 8 | 0 | 575 | 119 |
 | lb | 894 | 0 | 5 | 246 | 0 |
 
 Cotas superiores com prova Lean externa da mesma cota (Florath, commit fixado, não reconstruída aqui, por isso não sobe o estado): 527.
@@ -25,9 +25,9 @@ Cotas superiores com prova Lean externa da mesma cota (Florath, commit fixado, n
 | 4 | 60 | 25 | 1 | 0 | 26 | 8 | 49 | 0 | 2 | 9 | 0 | 32 | 33 |
 | 5 | 60 | 21 | 0 | 0 | 26 | 13 | 51 | 0 | 0 | 9 | 0 | 27 | 28 |
 | 6 | 52 | 25 | 0 | 0 | 21 | 6 | 44 | 0 | 0 | 8 | 0 | 25 | 24 |
-| 7 | 52 | 14 | 0 | 0 | 27 | 11 | 40 | 0 | 2 | 10 | 0 | 25 | 25 |
-| 8 | 52 | 24 | 0 | 0 | 22 | 6 | 43 | 0 | 0 | 9 | 0 | 23 | 25 |
-| 9 | 52 | 21 | 0 | 0 | 23 | 8 | 43 | 0 | 0 | 9 | 0 | 22 | 22 |
+| 7 | 52 | 13 | 3 | 0 | 26 | 10 | 40 | 0 | 2 | 10 | 0 | 25 | 25 |
+| 8 | 52 | 24 | 2 | 0 | 20 | 6 | 43 | 0 | 0 | 9 | 0 | 23 | 25 |
+| 9 | 52 | 21 | 2 | 0 | 22 | 7 | 43 | 0 | 0 | 9 | 0 | 22 | 22 |
 | 10 | 52 | 26 | 0 | 0 | 21 | 5 | 44 | 0 | 0 | 8 | 0 | 20 | 21 |
 | 11 | 36 | 13 | 0 | 0 | 20 | 3 | 28 | 0 | 0 | 8 | 0 | 17 | 16 |
 | 12 | 36 | 14 | 0 | 0 | 20 | 2 | 28 | 0 | 0 | 8 | 0 | 19 | 18 |
@@ -390,18 +390,19 @@ Cotas superiores com prova Lean externa da mesma cota (Florath, commit fixado, n
 | K7(6,5) | 7 | FORMALIZED | 7 | CLAIMED | sim |
 | K7(6,6) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
 | K7(7,2) | 2401 | FORMALIZED | 1081 | CLAIMED | não |
-| K7(7,3) | 343 | FORMALIZED | 127 | CLAIMED | não |
+| K7(7,3) | 337 | WITNESS_CHECKED | 127 | CLAIMED | não |
 | K7(7,4) | 49 | INDEPENDENTLY_REPRODUCED | 25 | CLAIMED | não |
 | K7(7,5) | 11 | INDEPENDENTLY_REPRODUCED | 11 | CLAIMED | sim |
 | K7(7,6) | 7 | FORMALIZED | 7 | CLAIMED | sim |
 | K7(7,7) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
 | K7(8,1) | 117649 | INDEPENDENTLY_REPRODUCED | 117649 | FORMALIZED | sim |
-| K7(8,3) | 1887 | INDEPENDENTLY_REPRODUCED | 471 | CLAIMED | não |
+| K7(8,3) | 1715 | WITNESS_CHECKED | 471 | CLAIMED | não |
 | K7(8,5) | 49 | FORMALIZED | 20 | CLAIMED | não |
 | K7(8,6) | 7 | FORMALIZED | 7 | CLAIMED | sim |
 | K7(8,7) | 7 | FORMALIZED | 7 | CLAIMED | sim |
 | K7(8,8) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
 | K7(9,1) | 823543 | FORMALIZED | 733726 | CLAIMED | não |
+| K7(9,2) | 77518 | WITNESS_CHECKED | 30562 | CLAIMED | não |
 | K7(9,3) | 8575 | FORMALIZED | 2143 | CLAIMED | não |
 | K7(9,4) | 1134 | INDEPENDENTLY_REPRODUCED | 264 | CLAIMED | não |
 | K7(9,6) | 37 | FORMALIZED | 17 | CLAIMED | não |
@@ -429,12 +430,12 @@ Cotas superiores com prova Lean externa da mesma cota (Florath, commit fixado, n
 | K8(7,5) | 16 | INDEPENDENTLY_REPRODUCED | 14 | CLAIMED | não |
 | K8(7,6) | 8 | FORMALIZED | 8 | CLAIMED | sim |
 | K8(7,7) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
-| K8(8,3) | 4096 | FORMALIZED | 856 | CLAIMED | não |
+| K8(8,3) | 2560 | WITNESS_CHECKED | 856 | CLAIMED | não |
 | K8(8,6) | 12 | FORMALIZED | 12 | CLAIMED | sim |
 | K8(8,7) | 8 | FORMALIZED | 8 | CLAIMED | sim |
 | K8(8,8) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
 | K8(9,1) | 2097152 | CLAIMED | 2097152 | FORMALIZED | sim |
-| K8(9,4) | 2944 | FORMALIZED | 429 | CLAIMED | não |
+| K8(9,4) | 2560 | WITNESS_CHECKED | 429 | CLAIMED | não |
 | K8(9,6) | 48 | FORMALIZED | 22 | CLAIMED | não |
 | K8(9,7) | 8 | FORMALIZED | 8 | CLAIMED | sim |
 | K8(9,8) | 8 | FORMALIZED | 8 | CLAIMED | sim |
@@ -460,13 +461,13 @@ Cotas superiores com prova Lean externa da mesma cota (Florath, commit fixado, n
 | K9(7,6) | 9 | FORMALIZED | 9 | CLAIMED | sim |
 | K9(7,7) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
 | K9(8,2) | 59049 | INDEPENDENTLY_REPRODUCED | 23642 | CLAIMED | não |
-| K9(8,3) | 6561 | INDEPENDENTLY_REPRODUCED | 1464 | CLAIMED | não |
+| K9(8,3) | 4689 | WITNESS_CHECKED | 1464 | CLAIMED | não |
 | K9(8,4) | 729 | FORMALIZED | 181 | CLAIMED | não |
 | K9(8,5) | 120 | FORMALIZED | 39 | CLAIMED | não |
 | K9(8,6) | 17 | FORMALIZED | 15 | CLAIMED | não |
 | K9(8,7) | 9 | FORMALIZED | 9 | CLAIMED | sim |
 | K9(8,8) | 1 | FORMALIZED | 1 | FORMALIZED | sim |
-| K9(9,4) | 5103 | FORMALIZED | 722 | CLAIMED | não |
+| K9(9,4) | 4374 | WITNESS_CHECKED | 722 | CLAIMED | não |
 | K9(9,7) | 13 | FORMALIZED | 13 | CLAIMED | sim |
 | K9(9,8) | 9 | FORMALIZED | 9 | CLAIMED | sim |
 | K9(10,1) | 43046721 | CLAIMED | 43046721 | FORMALIZED | sim |

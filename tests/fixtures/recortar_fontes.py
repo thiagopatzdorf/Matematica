@@ -28,6 +28,11 @@ CELULAS = {
 # da tabela do Kéri") e a lista acima teria de crescer à mão a cada célula nova (a dos artigos trouxe dezenas).
 CELULAS |= {tuple(int(x) for x in k.split(","))
             for k in json.loads((AQUI.parents[1] / "ledger" / "ours.json").read_text())["cells"]}
+# Idem para as contribuições externas de ledger/sources.json (o build também aborta sem elas).
+CELULAS |= {(c["q"], c["n"], c["R"])
+            for spec in (json.loads((AQUI.parents[1] / "ledger" / "sources.json").read_text())
+                         .get("contribuicoes_externas") or {}).values() if isinstance(spec, dict)
+            for c in spec["cotas"]}
 
 
 def main(origem: Path) -> None:

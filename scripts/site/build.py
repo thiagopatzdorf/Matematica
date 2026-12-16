@@ -42,6 +42,7 @@ ROTULO_FONTE = {
     "marosi_2026": "Marosi 2026",
     "florath_lean": "Florath (Lean)",
     "literatura_pos_keri": "literatura pós-Kéri",
+    "contribuicao_externa": "contribuição externa",
 }
 ORDEM_FONTES = list(ROTULO_FONTE)
 

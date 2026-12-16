@@ -42,7 +42,6 @@ import CoveringLean.Ledger.Lin_K7_8_1
 import CoveringLean.Ledger.Lin_K8_7_2
 import CoveringLean.Ledger.Lin_K9_7_2
 import CoveringLean.Ledger.Lin_K9_8_2
-import CoveringLean.Ledger.Lin_K9_8_3
 import CoveringLean.Ledger.Lin_K10_9_2
 import CoveringLean.Ledger.Lin_K11_7_2
 import CoveringLean.Ledger.Lin_K13_8_2
@@ -1537,9 +1536,6 @@ theorem u2461 : UB 9 7 2 6561 :=
 -- código linear [8,5]_9 de raio 2 (busca local, tools/certificar/busca_linear.c)
 theorem u2462 : UB 9 8 2 59049 :=
   Lin.l_K9_8_2
--- código linear [8,4]_9 de raio 3 (busca local, tools/certificar/busca_linear.c)
-theorem u2463 : UB 9 8 3 6561 :=
-  Lin.l_K9_8_3
 -- coordenada muda (t = 1) de K2(3,1) ≤ 2
 theorem u2464 : UB 2 4 1 4 :=
   (UB.lengthen_dummy 1 u10).weaken (by decide) (by decide) (by decide)
@@ -1714,9 +1710,6 @@ theorem u2763 : UB 5 10 1 390625 :=
 -- coordenada muda (t = 1) de K7(6,2) ≤ 343
 theorem u2813 : UB 7 7 2 2401 :=
   (UB.lengthen_dummy 1 u2457).weaken (by decide) (by decide) (by decide)
--- alongamento livre (t = 1) de K7(6,2) ≤ 343
-theorem u2814 : UB 7 7 3 343 :=
-  (UB.lengthen_free 1 u2457).weaken (by decide) (by decide) (by decide)
 -- alongamento livre (t = 1) de K7(7,4) ≤ 49
 theorem u2819 : UB 7 8 5 49 :=
   (UB.lengthen_free 1 u2458).weaken (by decide) (by decide) (by decide)
@@ -1729,9 +1722,6 @@ theorem u2822 : UB 7 9 3 8575 :=
 -- coordenada muda (t = 1) de K7(9,1) ≤ 823543
 theorem u2826 : UB 7 10 1 5764801 :=
   (UB.lengthen_dummy 1 u2820).weaken (by decide) (by decide) (by decide)
--- alongamento livre (t = 1) de K8(7,2) ≤ 4096
-theorem u2847 : UB 8 8 3 4096 :=
-  (UB.lengthen_free 1 u2460).weaken (by decide) (by decide) (by decide)
 -- alongamento livre (t = 1) de K9(4,2) ≤ 27
 theorem u2867 : UB 9 5 3 27 :=
   (UB.lengthen_free 1 u2420).weaken (by decide) (by decide) (by decide)
@@ -2059,7 +2049,6 @@ theorem K7_6_2_le_343 : K 7 6 2 ≤ 343 := K_le u2457
 theorem K7_6_5_le_7 : K 7 6 5 ≤ 7 := K_le u1423
 theorem K7_6_6_le_1 : K 7 6 6 ≤ 1 := K_le u1425
 theorem K7_7_2_le_2401 : K 7 7 2 ≤ 2401 := K_le u2813
-theorem K7_7_3_le_343 : K 7 7 3 ≤ 343 := K_le u2814
 theorem K7_7_4_le_49 : K 7 7 4 ≤ 49 := K_le u2458
 theorem K7_7_6_le_7 : K 7 7 6 ≤ 7 := K_le u1433
 theorem K7_7_7_le_1 : K 7 7 7 ≤ 1 := K_le u1435
@@ -2090,7 +2079,6 @@ theorem K8_6_6_le_1 : K 8 6 6 ≤ 1 := K_le u1512
 theorem K8_7_2_le_4096 : K 8 7 2 ≤ 4096 := K_le u2460
 theorem K8_7_6_le_8 : K 8 7 6 ≤ 8 := K_le u1520
 theorem K8_7_7_le_1 : K 8 7 7 ≤ 1 := K_le u1522
-theorem K8_8_3_le_4096 : K 8 8 3 ≤ 4096 := K_le u2847
 theorem K8_8_7_le_8 : K 8 8 7 ≤ 8 := K_le u1531
 theorem K8_8_8_le_1 : K 8 8 8 ≤ 1 := K_le u1533
 theorem K8_9_7_le_8 : K 8 9 7 ≤ 8 := K_le u1542
@@ -2114,7 +2102,6 @@ theorem K9_7_2_le_6561 : K 9 7 2 ≤ 6561 := K_le u2461
 theorem K9_7_6_le_9 : K 9 7 6 ≤ 9 := K_le u1606
 theorem K9_7_7_le_1 : K 9 7 7 ≤ 1 := K_le u1608
 theorem K9_8_2_le_59049 : K 9 8 2 ≤ 59049 := K_le u2462
-theorem K9_8_3_le_6561 : K 9 8 3 ≤ 6561 := K_le u2463
 theorem K9_8_4_le_729 : K 9 8 4 ≤ 729 := K_le u2877
 theorem K9_8_7_le_9 : K 9 8 7 ≤ 9 := K_le u1617
 theorem K9_8_8_le_1 : K 9 8 8 ≤ 1 := K_le u1619
@@ -2628,7 +2615,6 @@ theorem todas_as_cotas :
     K 7 6 5 ≤ 7 ∧
     K 7 6 6 ≤ 1 ∧
     K 7 7 2 ≤ 2401 ∧
-    K 7 7 3 ≤ 343 ∧
     K 7 7 4 ≤ 49 ∧
     K 7 7 6 ≤ 7 ∧
     K 7 7 7 ≤ 1 ∧
@@ -2659,7 +2645,6 @@ theorem todas_as_cotas :
     K 8 7 2 ≤ 4096 ∧
     K 8 7 6 ≤ 8 ∧
     K 8 7 7 ≤ 1 ∧
-    K 8 8 3 ≤ 4096 ∧
     K 8 8 7 ≤ 8 ∧
     K 8 8 8 ≤ 1 ∧
     K 8 9 7 ≤ 8 ∧
@@ -2683,7 +2668,6 @@ theorem todas_as_cotas :
     K 9 7 6 ≤ 9 ∧
     K 9 7 7 ≤ 1 ∧
     K 9 8 2 ≤ 59049 ∧
-    K 9 8 3 ≤ 6561 ∧
     K 9 8 4 ≤ 729 ∧
     K 9 8 7 ≤ 9 ∧
     K 9 8 8 ≤ 1 ∧
@@ -3194,7 +3178,6 @@ theorem todas_as_cotas :
    CoveringLedger.K7_6_5_le_7,
    CoveringLedger.K7_6_6_le_1,
    CoveringLedger.K7_7_2_le_2401,
-   CoveringLedger.K7_7_3_le_343,
    CoveringLedger.K7_7_4_le_49,
    CoveringLedger.K7_7_6_le_7,
    CoveringLedger.K7_7_7_le_1,
@@ -3225,7 +3208,6 @@ theorem todas_as_cotas :
    CoveringLedger.K8_7_2_le_4096,
    CoveringLedger.K8_7_6_le_8,
    CoveringLedger.K8_7_7_le_1,
-   CoveringLedger.K8_8_3_le_4096,
    CoveringLedger.K8_8_7_le_8,
    CoveringLedger.K8_8_8_le_1,
    CoveringLedger.K8_9_7_le_8,
@@ -3249,7 +3231,6 @@ theorem todas_as_cotas :
    CoveringLedger.K9_7_6_le_9,
    CoveringLedger.K9_7_7_le_1,
    CoveringLedger.K9_8_2_le_59049,
-   CoveringLedger.K9_8_3_le_6561,
    CoveringLedger.K9_8_4_le_729,
    CoveringLedger.K9_8_7_le_9,
    CoveringLedger.K9_8_8_le_1,

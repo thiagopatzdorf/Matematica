@@ -207,7 +207,11 @@ def test_valor_do_cartao_diverge_do_ledger(cid):
     assert c["celula_ledger"] == cid
     assert c["melhor_conhecido"]["valor"] == cel["published"]["ub"]["value"]
     assert c["melhor_conhecido"]["fonte"] == cel["published"]["ub"]["source"]
-    assert c["nosso"]["valor"] == cel["ours_lean"]["M"] == cel["best"]["ub"]
+    assert c["nosso"]["valor"] == cel["ours_lean"]["M"]
+    # o nosso é o melhor conhecido, ou uma contribuição externa já o superou (K7(8,3): 1715 de Will
+    # Mitchell, issue #132); aí o cartão mostra essa como melhor_conhecido.
+    assert cel["best"]["ub"] == c["nosso"]["valor"] or (
+        cel["best"]["holder"] == "published" and cel["best"]["ub"] == c["melhor_conhecido"]["valor"] < c["nosso"]["valor"])
     assert c["nosso"]["prova"] == cel["ours_lean"]["declaration"] == c["enunciado_formal"]
     cand = next(h for h in c["historico"] if h["para"] == "candidato")["evidencia"]
     assert cand["sha256"] == cel["ours_lean"]["sha256"]
