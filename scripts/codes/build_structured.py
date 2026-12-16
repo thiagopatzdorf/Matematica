@@ -203,13 +203,14 @@ PROVENANCE = {
 
 
 def _literatura() -> dict:
-    """Proveniência dos códigos reconstruídos de artigos (tools/literatura/codigos_papers.py): vem do
-    registro P-lit-* de ledger/provenance.json, para não haver duas cópias da mesma informação."""
+    """Proveniência dos códigos reconstruídos de artigos (tools/literatura/codigos_papers.py, registros
+    P-lit-*) e dos enviados por pessoas de fora (P-ext-*): vem de ledger/provenance.json, para não haver
+    duas cópias da mesma informação."""
     with open(os.path.join(ROOT, "ledger", "provenance.json"), encoding="utf-8") as f:
         reg = json.load(f)["registros"]
     out = {}
     for pid, r in reg.items():
-        if pid.startswith("P-lit-"):
+        if pid.startswith(("P-lit-", "P-ext-")):
             out[os.path.basename(r["codigo"])[:-4]] = {
                 "generator": r["gerador"], "commit": r["commit"], "seed": r["seed"], "command": r["comando"],
                 "date": r["data"], "agent": r["agente"], "repo_commit": None, "notes": r["lacuna"]}
@@ -218,13 +219,96 @@ def _literatura() -> dict:
 
 PROVENANCE.update(_literatura())
 
+# Estrutura declarada: o structure.py é quadrático no número de palavras (o K7(9,2) <= 77518 não termina)
+# e só acha subgrupos de Z_q^n, não a construção do autor. Para estes códigos o JSON sai da estrutura
+# dada aqui (copiada da issue de origem); o que os blocos não cobrem vira patch_words, e check_doc confere
+# que a expansão reproduz o .txt. {} = só a lista (a soma de F_9 não existe no formato: só Zq e xor).
+_XOR_2560 = {"generators": ["00112300", "00443700", "01013200", "02202200",
+                            "04263500", "10011111", "20022222", "40260244"],
+             "reps": ["00010000", "00011100", "00032257", "00045572", "00067725",
+                      "00216457", "00225700", "00234600", "00243125", "00261372"]}
+# K7(9,2) <= 77518 (issue #133): C = {x : Hx em D}, H = [I6 | A].
+_H_77518 = ["100000622", "010000012", "001000623", "000100532", "000010322", "000001002"]
+_D_77518 = (
+    "000000 001440 002110 004220 012301 013041 014411 016465 016521 021122 024602 025153 "
+    "025342 026012 030643 031313 033423 036203 041504 042244 043236 043614 045024 050325 "
+    "053105 054545 055215 060516 062626 065406 066146 102622 103362 104032 104412 106142 "
+    "111443 111503 114223 115663 116333 120264 121634 123044 126524 131125 132565 133235 "
+    "135345 140646 143426 144166 145536 146016 150130 152240 155020 156460 160321 161061 "
+    "162431 164541 201064 201124 204544 205214 206654 210515 211255 213365 215025 216145 "
+    "221446 222116 222306 223556 225666 230260 233040 234410 235150 240451 242561 245341 "
+    "246011 250642 251312 252052 254162 262243 263613 264353 266463 300136 301506 303616 "
+    "305621 306466 311060 312430 313100 314350 315210 320511 323361 324031 325401 330002 "
+    "332112 335662 336332 340263 341444 341633 342303 344413 352564 353234 354604 356014 "
+    "361315 362454 363326 364165 365346 365535 366205 401311 402051 402241 403421 405531 "
+    "410132 413612 414352 415022 420323 422433 423043 425213 426653 430514 431254 432624 "
+    "434034 442115 443555 444225 444605 446335 451636 454416 455156 456526 460450 461120 "
+    "463230 466010 500453 503233 504603 505343 506314 510644 512054 515534 516204 520135 "
+    "521505 522245 524222 524355 531262 532436 533106 534546 535513 536523 536656 541250 "
+    "542560 544030 545400 546140 550001 551441 553551 556331 561632 562302 563042 565152 "
+    "600265 602305 603542 605155 606525 610456 611126 612111 612566 614606 621630 622050 "
+    "623420 624160 626200 631501 634351 635021 636461 640322 641062 643102 646652 651253 "
+    "652623 653363 653615 654131 655403 656645 660004 663554 664224 665664 "
+).split()
+ESTRUTURA_DECLARADA = {
+    "q9_n9_R4_M4374": {},
+    "q9_n8_R3_M4689": {},
+    "q8_n8_R3_M2560": {"group": "xor", "subcode_cosets": [_XOR_2560]},
+    # o mesmo código com o dígito 0 acrescentado (K(n+1,R+1) <= K(n,R))
+    "q8_n9_R4_M2560": {"group": "xor", "subcode_cosets": [{k: [w + "0" for w in v] for k, v in _XOR_2560.items()}]},
+    "q7_n9_R2_M77518": {"parity_check": _H_77518, "coset_syndromes": _D_77518},
+}
+
+
+def declarada(words: list[str], q: int, n: int, R: int, M: int, prov: dict, decl: dict) -> dict:
+    """JSON covering-code/v1 a partir de uma estrutura declarada, sem o structure.py."""
+    doc: dict = {"format": cf.FORMAT, "q": q, "n": n, "R": R, "M": M,
+                 "digit_convention": "word text s[0]..s[n-1]; integer w = sum_k s[k]*q^k; digit k = (w // q^k) % q"}
+    group = decl.get("group", "Zq")
+    if group != "Zq":
+        doc["group"] = group
+    blocos: set = set()
+    if "parity_check" in decl:
+        # Núcleo de H = [I | A] (identidade nas primeiras colunas): uma linha da base por coluna livre.
+        H = [cf.parse_word(h, q, n) for h in decl["parity_check"]]
+        base = [tuple(1 if c == f else (-H[c][f]) % q if c < len(H) else 0 for c in range(n))
+                for f in range(len(H), n)]
+        G, P = cf.rref_right(base, q, n)
+        H2, N = cf.parity_from_generator(G, P, q, n)
+        if [cf.word_str(h) for h in H2] != decl["parity_check"]:
+            raise cf.FormatError("parity_check declarada não está na forma [I | A] que o formato gera")
+        doc["linear_base"] = {"k": len(G), "generator": [cf.word_str(g) for g in G], "info_columns": P,
+                              "parity_check": decl["parity_check"], "check_columns": N,
+                              "coset_syndromes": sorted(decl["coset_syndromes"])}
+        nucleo = cf.span(G, q, n)
+        for s in decl["coset_syndromes"]:
+            r = [0] * n
+            for i, c in enumerate(N):
+                r[c] = int(s[i])
+            blocos |= {cf.word_str(cf.add(r, x, q)) for x in nucleo}
+    doc["subcode_cosets"] = decl.get("subcode_cosets", [])
+    for blk in doc["subcode_cosets"]:
+        sub = cf.span([cf.parse_word(g, q, n) for g in blk["generators"]], q, n, group)
+        for r in blk["reps"]:
+            blocos |= {cf.word_str(cf.add(cf.parse_word(r, q, n), x, q, group)) for x in sub}
+    doc["patch_words"] = sorted(set(words) - blocos)
+    doc["provenance"] = prov
+    doc["canonical_sha256"] = cf.canonical_sha256(words)
+    if set(cf.check_doc(doc)) != set(words):  # check_doc já acusa bloco sobreposto, M errado e sha256
+        raise cf.FormatError("a estrutura declarada não reproduz o .txt")
+    return doc
+
 
 def build(txt: str) -> tuple[str, str]:
     q, n, R, M = cf.parse_cell_name(txt)
     name = os.path.basename(txt)[:-4]
     prov = dict(PROVENANCE.get(name, _UNKNOWN))
     dims = prov.pop("dims", None)
-    doc = st.structure(cf.read_txt(txt, q, n), q, n, R, M, prov, dims)
+    words = cf.read_txt(txt, q, n)
+    if name in ESTRUTURA_DECLARADA:
+        doc = declarada(words, q, n, R, M, prov, ESTRUTURA_DECLARADA[name])
+    else:
+        doc = st.structure(words, q, n, R, M, prov, dims)
     out = os.path.join(ROOT, "data", "structured", name + ".json")
     return out, cf.dump(doc)
 

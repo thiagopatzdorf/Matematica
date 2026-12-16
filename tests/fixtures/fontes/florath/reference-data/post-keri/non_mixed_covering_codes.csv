@@ -42,8 +42,10 @@ q,n,r,lower_bound,upper_bound,lower_bound_reference,upper_bound_reference
 7,5,2,55,97,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 7,5,3,15,17,lit_haas_schlage_puchta_quistorff_2008_2009,lit_rivas_soriano_2005_2008
 7,6,4,13,15,lit_haas_schlage_puchta_quistorff_2008_2009,lit_keri_ostergard_2005
+7,7,3,127,343,lit_haas_halupczok_schlage_puchta_2009,rule_radius_length_monotonicity;lit_bartoli_davydov_marcugini_pambianco_2020
 7,7,5,11,11,lit_haas_schlage_puchta_quistorff_2008_2009,lit_haas_schlage_puchta_quistorff_2008_2009
 7,8,3,457,2337,rule_improved_sphere_covering_bound,rule_direct_sum
+7,9,2,29889,94587,lit_lang_quistorff_schneider_2006_2007,rule_direct_sum
 7,9,4,264,1843,lit_haas_halupczok_schlage_puchta_2009,rule_direct_sum
 7,9,6,17,37,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 7,10,4,1007,6517,rule_improved_sphere_covering_bound,rule_direct_sum
@@ -51,12 +53,16 @@ q,n,r,lower_bound,upper_bound,lower_bound_reference,upper_bound_reference
 8,5,2,83,128,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 8,7,4,37,92,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 8,7,5,14,16,lit_haas_schlage_puchta_quistorff_2008_2009,lit_keri_ostergard_2005
+8,8,3,829,4096,rule_improved_sphere_covering_bound,rule_radius_length_monotonicity
 8,8,6,12,12,lit_haas_schlage_puchta_quistorff_2008_2009,lit_haas_schlage_puchta_quistorff_2008_2009
+8,9,4,409,2944,lit_lang_quistorff_schneider_2006_2007,rule_direct_sum
 8,9,6,22,48,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 9,5,2,113,189,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 9,7,4,51,120,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 9,7,5,16,21,lit_haas_schlage_puchta_quistorff_2008_2009,lit_keri_ostergard_2005
+9,8,3,1413,6561,lit_chen_honkala_1990,rule_radius_length_monotonicity
 9,8,6,15,17,lit_haas_schlage_puchta_quistorff_2008_2009,lit_keri_ostergard_2005
+9,9,4,703,5103,lit_lang_quistorff_schneider_2006_2007,rule_direct_sum
 9,9,7,13,13,lit_haas_schlage_puchta_quistorff_2008_2009,lit_haas_schlage_puchta_quistorff_2008_2009
 10,5,2,149,250,lit_haas_halupczok_schlage_puchta_2009,lit_keri_ostergard_2005
 10,7,5,19,26,lit_haas_schlage_puchta_quistorff_2008_2009,lit_keri_ostergard_2005

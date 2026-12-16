@@ -1,0 +1,47 @@
+{
+ "format": "covering-code/v1",
+ "q": 8,
+ "n": 8,
+ "R": 3,
+ "M": 2560,
+ "digit_convention": "word text s[0]..s[n-1]; integer w = sum_k s[k]*q^k; digit k = (w // q^k) % q",
+ "group": "xor",
+ "subcode_cosets": [
+  {
+   "generators": [
+    "00112300",
+    "00443700",
+    "01013200",
+    "02202200",
+    "04263500",
+    "10011111",
+    "20022222",
+    "40260244"
+   ],
+   "reps": [
+    "00010000",
+    "00011100",
+    "00032257",
+    "00045572",
+    "00067725",
+    "00216457",
+    "00225700",
+    "00234600",
+    "00243125",
+    "00261372"
+   ]
+  }
+ ],
+ "patch_words": [],
+ "provenance": {
+  "generator": "construção de Will Mitchell: base de 4 classes laterais de um código de 512 palavras (descida gulosa sobre síndromes, semente 2004) mais um remendo de 512 palavras de uma sessão de IA; a lista final é a união de 10 classes laterais de um subgrupo aditivo (soma xor dos dígitos) de 256 elementos, segundo a issue",
+  "commit": null,
+  "seed": 2004,
+  "command": null,
+  "date": "2026-12-06",
+  "agent": "Will Mitchell (GitHub StartupBros, ORCID 0009-0004-3012-3041)",
+  "repo_commit": null,
+  "notes": "O construtor e o remendo não foram publicados (a semente 2004 é a da descida gulosa da base); a lista é reproduzível dos 8 geradores e 10 representantes da issue #134 e foi conferida aqui pelo tools/verify."
+ },
+ "canonical_sha256": "603b2eac42a92445cee96c069ae72ac930ab9f1c05c9dc735521f27739358f40"
+}

@@ -89,11 +89,11 @@ O bloco abaixo é gerado a partir de `ledger/cells.json` e não se edita à mão
 | células `K_q(n,R)` no ledger (q de 2 a 21) | **1145** |
 | exatas (cota inferior = superior) | **524** |
 | abertas | **621** |
-| cotas superiores que são teorema do kernel do Lean (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **700** de 1145 (579 + 121) |
+| cotas superiores que são teorema do kernel do Lean (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **694** de 1145 (575 + 119) |
 | cotas inferiores por estado (quase todas herdadas da literatura) | CLAIMED 894 · CERTIFICATE_VERIFIED 5 · FORMALIZED 246 |
 | exatas fechadas aqui (o intervalo publicado estava aberto) | **5** (1 com as duas cotas no kernel; 4 com a inferior por certificado verificado fora do Lean) |
-| células com teorema Lean próprio | **110** (12 abaixo da melhor cota superior publicada que achamos) |
-| códigos explícitos em `data/codes/` | **45** (todos passam no verificador C oficial, `tools/verify/check_all.sh`, no CI); 38 são a testemunha atual de uma cota do ledger, sha256 conferido |
+| células com teorema Lean próprio | **110** (11 abaixo da melhor cota superior publicada que achamos) |
+| códigos explícitos em `data/codes/` | **52** (todos passam no verificador C oficial, `tools/verify/check_all.sh`, no CI); 38 são a testemunha atual de uma cota do ledger, sha256 conferido |
 
 Versão 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · ledger atualizado em 2026-10-07. As cotas inferiores **não** estão, em geral, no Lean: só 246 delas são teorema do kernel.
 
@@ -110,7 +110,6 @@ Células com resultado próprio: teorema Lean nosso ou cota inferior por certifi
 | `K_4(7,4)` | 9–10 | **= 10** | CERTIFICATE_VERIFIED | WITNESS_CHECKED | [FIBRAS_RAIO_GERAL](docs/exatos/FIBRAS_RAIO_GERAL.md) · [código](data/codes/q4_n7_R4_M10.txt) |
 | `K_5(10,4)` | 177–875 | 177–**625** (−28,6 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringKernel.K5_10_4_le_625_kernel` · [código](data/codes/q5_n10_R4_M625.txt) |
 | `K_7(9,4)` | 264–1475 | 264–**1134** (−23,1 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_9_4_le_1134_syn` · [código](data/codes/q7_n9_R4_M1134.txt) |
-| `K_7(8,3)` | 471–2337 | 471–**1887** (−19,3 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_8_3_le_1887_syn` · [código](data/codes/q7_n8_R3_M1887.txt) |
 | `K_7(10,4)` | 1007–6517 | 1007–**5607** (−14,0 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K7_10_4_le_5607_syn` · [código](data/codes/q7_n10_R4_M5607.txt) |
 | `K_5(9,5)` | 19–55 | 19–**50** (−9,1 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringKernel.K5_9_5_le_50_kernel` · [código](data/codes/q5_n9_R5_M50.txt) |
 | `K_5(11,4)` | 546–3125 | 546–**2875** (−8,0 %) | CLAIMED | INDEPENDENTLY_REPRODUCED | `Syn.K5_11_4_le_2875_syn` · [código](data/codes/q5_n11_R4_M2875.txt) |
@@ -143,6 +142,7 @@ Células com resultado próprio: teorema Lean nosso ou cota inferior por certifi
 | `K_6(10,6)` | 25–72 | 25–72 | CLAIMED | FORMALIZED | `CoveringLit.K6_10_6_le_72` |
 | `K_7(5,2)` | 55–97 | 55–97 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K7_5_2_le_97` · [código](data/codes/q7_n5_R2_M97.txt) |
 | `K_7(7,5)` | = 11 | **= 11** | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K7_7_5_le_11` · [código](data/codes/q7_n7_R5_M11.txt) |
+| `K_7(8,3)` | 471–1715 | 471–1715 | CLAIMED | WITNESS_CHECKED | [código](data/codes/q7_n8_R3_M1715.txt) |
 | `K_7(9,6)` | 17–37 | 17–37 | CLAIMED | FORMALIZED | `CoveringLit.K7_9_6_le_37` |
 | `K_8(5,2)` | 83–128 | 83–128 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K8_5_2_le_128` · [código](data/codes/q8_n5_R2_M128.txt) |
 | `K_8(7,4)` | 37–92 | 37–92 | CLAIMED | INDEPENDENTLY_REPRODUCED | `CoveringLit.K8_7_4_le_92` · [código](data/codes/q8_n7_R4_M92.txt) |

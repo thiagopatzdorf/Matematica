@@ -40,14 +40,17 @@ RAIZ = AQUI.parent
 # o crédito (quem publicou primeiro).
 # A compilação pós-Kéri repete valores das fontes primárias; fica por último
 # para só levar o crédito quando for estritamente melhor (ex.: Wu–Chen 2024).
+# Contribuição externa (código enviado por issue e conferido aqui) vem depois de toda a literatura:
+# num empate, quem publicou antes leva o crédito.
 PRIORIDADE = {"keri_2011": 0, "gijswijt_polak_2025": 1, "marosi_2026": 2,
-              "florath_lean": 3, "literatura_pos_keri": 4}
+              "florath_lean": 3, "literatura_pos_keri": 4, "contribuicao_externa": 5}
 ROTULO = {
     "keri_2011": "Kéri 2011 (tabelas, http://old.sztaki.hu/~keri/codes/)",
     "gijswijt_polak_2025": "Gijswijt–Polak, arXiv:2504.01932",
     "marosi_2026": "Marosi, arXiv:2608.19872 (Mapika/coldcase)",
     "florath_lean": "Florath, banco Lean, arXiv:2606.09600",
     "literatura_pos_keri": "literatura pós-Kéri compilada por Florath (reference-data/post-keri)",
+    "contribuicao_externa": "contribuição externa (issue neste repositório; código conferido pelo tools/verify)",
 }
 
 
@@ -227,7 +230,7 @@ def _melhor(candidatos: list[tuple[int, str]], maior: bool):
 
 def montar_celula(e: dict, gp: int | None, mub: dict | None, mlb: dict | None,
                   flo: dict | None, ev: dict | None, lit: dict | None = None,
-                  legendas: dict | None = None) -> dict:
+                  legendas: dict | None = None, ext: dict | None = None) -> dict:
     q, n, R = e["q"], e["n"], e["R"]
     legendas = legendas if legendas is not None else {"q=2": LEGENDA_KERI_Q2}
     pub = {
@@ -241,6 +244,8 @@ def montar_celula(e: dict, gp: int | None, mub: dict | None, mlb: dict | None,
         "florath_lean": flo,
         "literatura_pos_keri": lit,
     }
+    if ext:  # só nas células com contribuição, para não mudar as outras 1145 linhas do cells.json
+        pub["contribuicao_externa"] = ext
     if mub or mlb:
         pub["marosi_2026"] = {"ub": mub["ours"] if mub else None,
                               "code_file": mub["code_file"] if mub else None,
@@ -257,6 +262,8 @@ def montar_celula(e: dict, gp: int | None, mub: dict | None, mlb: dict | None,
     if lit:
         lbs.append((lit["lb"], "literatura_pos_keri"))
         ubs.append((lit["ub"], "literatura_pos_keri"))
+    if ext:
+        ubs.append((ext["ub"], "contribuicao_externa"))
     ev = ev or {"ub": [], "lb": []}
     best_lb = _melhor(lbs, maior=True)
     best_ub = _melhor(ubs, maior=False)
@@ -272,7 +279,7 @@ def montar_celula(e: dict, gp: int | None, mub: dict | None, mlb: dict | None,
             "sources": pub,
         },
         "marosi_attacked": {"ub": bool(ev["ub"]), "lb": bool(ev["lb"]), "evidence": ev["ub"] + ev["lb"]},
-        # Superior melhorada por alguém depois de 2011 (Marosi ou Florath).
+        # Superior melhorada por alguém depois de 2011 (Marosi, Florath ou contribuição externa).
         "ub_improved_since_2011": best_ub is not None and best_ub["value"] < e["ub"],
         "ours_computational": None,
         "ours_lean": None,
@@ -364,7 +371,9 @@ def _fonte_publicada(cel: dict, lado: str, valor: int):
     b = cel["published"][lado]
     if b is None or b["value"] != valor:
         return None, None
-    return {"source": b["source"], "ref": _ref_fonte(cel, b["source"], lado)}, _versao(b["source"], lado)
+    s = cel["published"]["sources"].get(b["source"]) or {}
+    versao = s.get("versao") or _versao(b["source"], lado)
+    return {"source": b["source"], "ref": _ref_fonte(cel, b["source"], lado)}, versao
 
 
 def _externa(cel: dict, lado: str, valor: int):
@@ -407,6 +416,13 @@ def certificar_ub(cel: dict, formal: dict | None = None) -> dict:
             fonte, versao = {"source": "nosso", "ref": comp.get("provenance")}, None
         estado = "WITNESS_CHECKED"
         prov = _prov(fonte, versao, comp["file"], comp["sha256"], VERIFICADOR_C)
+    elif fonte and fonte["source"] == "contribuicao_externa":
+        # Código de terceiros em data/codes/, conferido pelo tools/verify (check_all.sh): o witness
+        # é verificado aqui, mas a cota é de quem enviou, não nossa.
+        ext = cel["published"]["sources"]["contribuicao_externa"]
+        estado = "WITNESS_CHECKED"
+        prov = _prov(fonte, versao, ext["codigo"], ext["sha256"], VERIFICADOR_C)
+        prov["autor"] = ext["autor"]
     else:
         estado = "CLAIMED"
         prov = _prov(fonte, versao, lacuna="cota herdada da literatura; nenhum certificado conferido aqui")
@@ -524,6 +540,11 @@ def corrigir_n_optimal(e: dict) -> dict:
 
 def versoes(sources: dict, fontes: dict) -> dict:
     out = {}
+    for quem, spec in (sources.get("contribuicoes_externas") or {}).items():
+        if isinstance(spec, dict):
+            out[f"contribuicoes_externas:{quem}"] = {
+                "autor": spec["autor"], "doi": spec.get("doi"), "lido_em": spec.get("lido_em"),
+                "issues": sorted({c["issue"] for c in spec["cotas"]})}
     for repo, spec in sources.items():
         if not isinstance(spec, dict) or "arquivos" not in spec:
             continue
@@ -531,6 +552,39 @@ def versoes(sources: dict, fontes: dict) -> dict:
             out[f"{repo}:{nome_arq}"] = {"repo": spec["repo"], "commit": spec["commit"], "arquivo": caminho,
                                          "lido_em": spec.get("lido_em"),
                                          "sha256": fontes.get(nome_arq, (None, None))[1]}
+    return out
+
+
+def contribuicoes_externas(sources: dict, raiz: Path = RAIZ) -> dict:
+    """{chave: entrada de published.sources["contribuicao_externa"]} de sources.json.
+
+    Cota superior enviada por alguém de fora, com o código em data/codes/. Aborta se o arquivo não
+    existe, se o sha256 não bate ou se o nome não é o da célula: o ledger não cita witness que não
+    confere. Na mesma célula fica a menor cota, e no empate a mais antiga."""
+    out: dict = {}
+    for quem, spec in (sources.get("contribuicoes_externas") or {}).items():
+        if not isinstance(spec, dict):
+            continue
+        for c in spec["cotas"]:
+            q, n, R, v = c["q"], c["n"], c["R"], c["valor"]
+            if c.get("lado", "ub") != "ub":
+                raise SystemExit(f"contribuição externa de {quem}: só cota superior por enquanto ({c})")
+            arq = raiz / c["codigo"]
+            if Path(c["codigo"]).name != f"q{q}_n{n}_R{R}_M{v}.txt":
+                raise SystemExit(f"contribuição externa {nome(q, n, R)}: arquivo {c['codigo']} não é o da célula")
+            if not arq.exists() or hashlib.sha256(arq.read_bytes()).hexdigest() != c["sha256"]:
+                raise SystemExit(f"contribuição externa {nome(q, n, R)}: {c['codigo']} ausente ou com sha256 diferente")
+            ref = f"{spec['autor']}, issue #{c['issue']} ({c['data']})"
+            if c.get("derivado_de"):
+                ref += f", derivado de {c['derivado_de']}"
+            if spec.get("doi"):
+                ref += f", doi:{spec['doi']}"
+            e = {"ub": v, "ub_ref": ref, "autor": spec["autor"], "issue": c["issue"], "data": c["data"],
+                 "codigo": c["codigo"], "sha256": c["sha256"], "proveniencia": c.get("proveniencia"),
+                 "versao": f"contribuicoes_externas:{quem}"}
+            k = chave(q, n, R)
+            if k not in out or (v, c["data"]) < (out[k]["ub"], out[k]["data"]):
+                out[k] = e
     return out
 
 
@@ -555,6 +609,7 @@ def construir(fontes: dict, ours: dict, sources: dict, formal: dict | None = Non
     flo = tabela_florath(fontes)
     lit = tabela_florath(fontes, "post_keri_table")
     ev = evidencias_marosi(fontes)
+    ext = contribuicoes_externas(sources)
     legendas = legendas_keri(bounds)
     nossos = ours.get("cells", {})
     formal = carregar_formal() if formal is None else formal
@@ -566,8 +621,10 @@ def construir(fontes: dict, ours: dict, sources: dict, formal: dict | None = Non
         k = chave(e["q"], e["n"], e["R"])
         vistos.add(k)
         c = montar_celula(e, e.get("lb_updated"), mub.get(k), mlb.get(k), flo.get(k), ev.get(k), lit.get(k),
-                          legendas)
+                          legendas, ext.pop(k, None))
         cells.append(certificar(aplicar_nosso(c, nossos.get(k)), nossos.get(k), formal.get(k), formal_lb.get(k)))
+    if ext:
+        raise SystemExit(f"contribuição externa fora da tabela do Kéri: {sorted(ext)}")
     faltando = sorted(set(nossos) - vistos)
     if faltando:
         raise SystemExit(f"células nossas fora da tabela do Kéri: {faltando}")

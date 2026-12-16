@@ -90,6 +90,37 @@ class GeneratorsRegenerateTheCodes(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
 
 
+class DeclaredStructure(unittest.TestCase):
+    """build_structured.declarada: códigos grandes (K7(9,2) <= 77518) não passam pelo structure.py,
+    que é quadrático e não termina; a estrutura vem da issue de origem e tem de reproduzir o .txt."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, os.path.join(ROOT, "scripts", "codes"))
+        import build_structured
+        cls.bs = build_structured
+
+    def test_77518_sai_da_estrutura_declarada_sem_chamar_o_structure_py(self):
+        txt = os.path.join(ROOT, "data", "codes", "q7_n9_R2_M77518.txt")
+        original = self.bs.st.structure
+        self.bs.st.structure = lambda *a, **k: self.fail("structure.py chamado em código com estrutura declarada")
+        try:
+            out, text = self.bs.build(txt)
+        finally:
+            self.bs.st.structure = original
+        self.assertEqual(text, read(out))
+        d = json.loads(text)
+        self.assertEqual((d["linear_base"]["k"], len(d["linear_base"]["coset_syndromes"]), len(d["patch_words"])),
+                         (3, 226, 0))
+
+    def test_estrutura_declarada_que_nao_reproduz_o_txt_reprova(self):
+        words = read(os.path.join(ROOT, "data", "codes", "q8_n8_R3_M2560.txt")).split()
+        decl = copy.deepcopy(self.bs.ESTRUTURA_DECLARADA["q8_n8_R3_M2560"])
+        decl["subcode_cosets"][0]["reps"][0] = "00000000"  # outra classe: sobra palavra e o total passa de M
+        with self.assertRaises(cf.FormatError):
+            self.bs.declarada(words, 8, 8, 3, 2560, {}, decl)
+
+
 class ExpandRejectsBrokenDocuments(unittest.TestCase):
     def setUp(self):
         self.doc = cf.load(os.path.join(ROOT, "data", "structured", "q7_n9_R4_M1285.json"))

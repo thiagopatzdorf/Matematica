@@ -400,3 +400,46 @@ def test_ledger_publicado_diz_a_tabela_do_keri_em_toda_cota_que_vem_dela():
     d = {c["id"]: c for c in cells}
     assert d["K7(9,3)"]["published"]["sources"]["keri_2011"]["ub_ref"] == \
         "chave 'f' da tabela do Kéri para q≥6 (direct sum)"
+
+
+def test_k7_8_3_superior_1715_de_contribuicao_externa_vence_a_nossa_1887_sem_virar_nossa(ledger_recortado):
+    """Código enviado por issue (Will Mitchell, #132) entra como fonte publicada externa: o crédito é
+    dele, o witness é conferido aqui (WITNESS_CHECKED) e o nosso 1887 no Lean continua registrado."""
+    c = _celulas(ledger_recortado)[(7, 8, 3)]
+    assert c["published"]["ub"]["value"] == 1715
+    assert c["published"]["ub"]["source"] == "contribuicao_externa"
+    assert c["best"] == {"ub": 1715, "holder": "published", "beats_published": False}
+    assert c["ours_lean"]["M"] == 1887
+    ub = c["certification"]["ub"]
+    assert ub["state"] == "WITNESS_CHECKED"
+    assert ub["provenance"]["fonte"]["source"] == "contribuicao_externa"
+    assert "Will Mitchell" in ub["provenance"]["fonte"]["ref"] and "#132" in ub["provenance"]["fonte"]["ref"]
+    assert ub["provenance"]["witness"] == "data/codes/q7_n8_R3_M1715.txt"
+    assert ub["provenance"]["versao"] in build.carregar(ledger_recortado / "cells.json")["meta"]["versoes"]
+
+
+def test_contribuicao_externa_com_sha256_que_nao_bate_com_o_arquivo_aborta_o_build():
+    ours, sources = _ours_e_sources()
+    sources["contribuicoes_externas"]["will_mitchell"]["cotas"][0]["sha256"] = "0" * 64
+    with pytest.raises(SystemExit, match="sha256"):
+        build.construir(build.ler_fontes(FONTES, sources), ours, sources)
+
+
+def test_contribuicao_externa_empata_com_a_literatura_e_o_credito_fica_com_a_fonte_mais_antiga():
+    assert build.PRIORIDADE["contribuicao_externa"] > max(v for k, v in build.PRIORIDADE.items()
+                                                          if k != "contribuicao_externa")
+    cand = [(343, "keri_2011"), (343, "contribuicao_externa")]
+    assert build._melhor(cand, maior=False)["source"] == "keri_2011"
+
+
+def test_toda_contribuicao_externa_tem_registro_de_proveniencia_com_os_seis_campos_e_o_mesmo_sha256():
+    prov = json.loads((RAIZ / "ledger" / "provenance.json").read_text())
+    sources = json.loads((RAIZ / "ledger" / "sources.json").read_text())
+    for spec in sources["contribuicoes_externas"].values():
+        if not isinstance(spec, dict):
+            continue
+        for c in spec["cotas"]:
+            reg = prov["registros"][c["proveniencia"]]
+            assert reg["codigo"] == c["codigo"] and reg["sha256"] == c["sha256"], c["celula"]
+            faltando = [f for f in prov["campos"] if reg.get(f) is None]
+            assert not faltando or reg.get("lacuna"), (c["celula"], faltando)

@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T00:48:35+00:00",
-  "commit": "080a818c39e01dcb0b0140ee764dad339c359444",
+  "gerado_em": "2026-12-16T02:24:34+00:00",
+  "commit": "35acb43a713523cf88235923f2abc582be3f80f8",
   "versao": "0.10.0",
   "doi": "10.5281/zenodo.23214556",
   "doi_da_versao": "0.10.0",
@@ -10,11 +10,11 @@
   "exatas": 524,
   "abertas": 621,
   "superiores_por_estado": {
-    "CLAIMED": 444,
-    "WITNESS_CHECKED": 1,
+    "CLAIMED": 443,
+    "WITNESS_CHECKED": 8,
     "CERTIFICATE_VERIFIED": 0,
-    "FORMALIZED": 579,
-    "INDEPENDENTLY_REPRODUCED": 121
+    "FORMALIZED": 575,
+    "INDEPENDENTLY_REPRODUCED": 119
   },
   "inferiores_por_estado": {
     "CLAIMED": 894,
@@ -145,14 +145,6 @@
       "fonte": "Lean: CoveringK764.K_7_6_4_le_14"
     },
     {
-      "celula": "K7(8,3)",
-      "antes": "471 ≤ K ≤ 2337",
-      "agora": "471 ≤ K ≤ 1887",
-      "estado_lb": "CLAIMED",
-      "estado_ub": "INDEPENDENTLY_REPRODUCED",
-      "fonte": "Lean: Syn.K7_8_3_le_1887_syn"
-    },
-    {
       "celula": "K7(9,4)",
       "antes": "264 ≤ K ≤ 1475",
       "agora": "264 ≤ K ≤ 1134",
@@ -169,5 +161,5 @@
       "fonte": "Lean: Syn.K7_10_4_le_5607_syn"
     }
   ],
-  "codigos_verificados": 45
+  "codigos_verificados": 52
 }

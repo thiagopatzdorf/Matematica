@@ -37,12 +37,6 @@ theorem e3157 : UB 2 19 6 32 :=
 -- teorema do kernel fora do lote (Syn.K2_24_5_le_1024_syn)
 theorem e3160 : UB 2 24 5 1024 :=
   UB.of_exists Syn.K2_24_5_le_1024_syn
--- teorema do kernel fora do lote (CoveringLit.K8_5_2_le_128)
-theorem e3175 : UB 8 5 2 128 :=
-  K_le_iff.mp CoveringLit.K8_5_2_le_128
--- teorema do kernel fora do lote (CoveringLit.K9_5_2_le_189)
-theorem e3180 : UB 9 5 2 189 :=
-  K_le_iff.mp CoveringLit.K9_5_2_le_189
 -- teorema do kernel fora do lote (CoveringLit.K9_7_4_le_120)
 theorem e3181 : UB 9 7 4 120 :=
   K_le_iff.mp CoveringLit.K9_7_4_le_120
@@ -112,15 +106,9 @@ theorem e3256 : UB 2 25 5 2048 :=
 -- coordenada muda (t = 1) de K2(25,5) ≤ 2048
 theorem e3258 : UB 2 26 5 4096 :=
   (UB.lengthen_dummy 1 e3256).weaken (by decide) (by decide) (by decide)
--- soma direta de K8(4,2) ≤ 23 e K8(5,2) ≤ 128
-theorem e3287 : UB 8 9 4 2944 :=
-  (UB.direct_sum CoveringLedger.u2418 e3175).weaken (by decide) (by decide) (by decide)
 -- alongamento livre (t = 1) de K9(7,4) ≤ 120
 theorem e3293 : UB 9 8 5 120 :=
   (UB.lengthen_free 1 e3181).weaken (by decide) (by decide) (by decide)
--- soma direta de K9(4,2) ≤ 27 e K9(5,2) ≤ 189
-theorem e3294 : UB 9 9 4 5103 :=
-  (UB.direct_sum CoveringLedger.u2420 e3180).weaken (by decide) (by decide) (by decide)
 -- soma direta de K10(4,2) ≤ 34 e K10(5,2) ≤ 250
 theorem e3303 : UB 10 9 4 8500 :=
   (UB.direct_sum CoveringLedger.u2380 e3185).weaken (by decide) (by decide) (by decide)
@@ -173,9 +161,7 @@ theorem K2_22_7_le_64 : K 2 22 7 ≤ 64 := K_le e3253
 theorem K2_24_8_le_64 : K 2 24 8 ≤ 64 := K_le e3255
 theorem K2_25_5_le_2048 : K 2 25 5 ≤ 2048 := K_le e3256
 theorem K2_26_5_le_4096 : K 2 26 5 ≤ 4096 := K_le e3258
-theorem K8_9_4_le_2944 : K 8 9 4 ≤ 2944 := K_le e3287
 theorem K9_8_5_le_120 : K 9 8 5 ≤ 120 := K_le e3293
-theorem K9_9_4_le_5103 : K 9 9 4 ≤ 5103 := K_le e3294
 theorem K10_9_4_le_8500 : K 10 9 4 ≤ 8500 := K_le e3303
 theorem K13_8_4_le_3249 : K 13 8 4 ≤ 3249 := K_le e3318
 theorem K14_8_4_le_4356 : K 14 8 4 ≤ 4356 := K_le e3324
@@ -202,9 +188,7 @@ theorem todas_as_cotas :
     K 2 24 8 ≤ 64 ∧
     K 2 25 5 ≤ 2048 ∧
     K 2 26 5 ≤ 4096 ∧
-    K 8 9 4 ≤ 2944 ∧
     K 9 8 5 ≤ 120 ∧
-    K 9 9 4 ≤ 5103 ∧
     K 10 9 4 ≤ 8500 ∧
     K 13 8 4 ≤ 3249 ∧
     K 14 8 4 ≤ 4356 ∧
@@ -228,9 +212,7 @@ theorem todas_as_cotas :
    CoveringLedgerExt.K2_24_8_le_64,
    CoveringLedgerExt.K2_25_5_le_2048,
    CoveringLedgerExt.K2_26_5_le_4096,
-   CoveringLedgerExt.K8_9_4_le_2944,
    CoveringLedgerExt.K9_8_5_le_120,
-   CoveringLedgerExt.K9_9_4_le_5103,
    CoveringLedgerExt.K10_9_4_le_8500,
    CoveringLedgerExt.K13_8_4_le_3249,
    CoveringLedgerExt.K14_8_4_le_4356,
