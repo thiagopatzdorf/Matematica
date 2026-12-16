@@ -20,7 +20,7 @@
   var DADOS_EMBUTIDOS = {
     versao: "0.10.0", doi: "10.5281/zenodo.23214556", doi_conceito: "10.5281/zenodo.23085769", celulas_total: 1145, exatas: 524, abertas: 621,
     superiores_por_estado: { CLAIMED: 444, WITNESS_CHECKED: 1, CERTIFICATE_VERIFIED: 0, FORMALIZED: 579, INDEPENDENTLY_REPRODUCED: 121 },
-    inferiores_por_estado: { CLAIMED: 1138, WITNESS_CHECKED: 0, CERTIFICATE_VERIFIED: 5, FORMALIZED: 2, INDEPENDENTLY_REPRODUCED: 0 },
+    inferiores_por_estado: { CLAIMED: 894, WITNESS_CHECKED: 0, CERTIFICATE_VERIFIED: 5, FORMALIZED: 246, INDEPENDENTLY_REPRODUCED: 0 },
     destaques: [
       { celula: "K3(6,2)", antes: "15–17", agora: "= 17", estado_lb: "CERTIFICATE_VERIFIED", estado_ub: "INDEPENDENTLY_REPRODUCED", fonte: "docs/exatos/NOVIDADE_V09.md" },
       { celula: "K7(6,4)", antes: "13–15", agora: "= 14", estado_lb: "CERTIFICATE_VERIFIED", estado_ub: "INDEPENDENTLY_REPRODUCED", fonte: "docs/exatos/NOVIDADE_V09.md" },

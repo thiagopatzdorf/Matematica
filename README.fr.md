@@ -92,12 +92,12 @@ Le bloc ci-dessous est généré à partir de `ledger/cells.json` et ne se modif
 | exactes (borne inférieure = borne supérieure) | **524** |
 | ouvertes | **621** |
 | bornes supérieures qui sont des théorèmes du noyau de Lean (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **700** sur 1145 (579 + 121) |
-| bornes inférieures par état (presque toutes héritées de la littérature) | CLAIMED 1138 · CERTIFICATE_VERIFIED 5 · FORMALIZED 2 |
+| bornes inférieures par état (presque toutes héritées de la littérature) | CLAIMED 894 · CERTIFICATE_VERIFIED 5 · FORMALIZED 246 |
 | valeurs exactes établies ici (l'intervalle publié était ouvert) | **5** (1 avec les deux bornes dans le noyau ; 4 avec la borne inférieure par certificat vérifié hors de Lean) |
 | cellules avec un théorème Lean à nous | **110** (12 sous la meilleure borne supérieure publiée que nous avons trouvée) |
 | codes explicites dans `data/codes/` | **45** (tous passent le vérificateur C officiel, `tools/verify/check_all.sh`, en CI) ; 38 sont le témoin actuel d'une borne du registre, sha256 vérifié |
 
-Version 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · registre mis à jour le 2026-10-07. Les bornes inférieures ne sont **pas**, en général, dans Lean : seules 2 d'entre elles sont des théorèmes du noyau.
+Version 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · registre mis à jour le 2026-10-07. Les bornes inférieures ne sont **pas**, en général, dans Lean : seules 246 d'entre elles sont des théorèmes du noyau.
 
 ### Faits marquants
 

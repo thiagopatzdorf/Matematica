@@ -74,8 +74,14 @@ def _fonte(c: dict) -> str:
 
 def _e_destaque(c: dict) -> bool:
     """Célula em que este repositório mudou algo: cota superior abaixo da
-    publicada, ou cota inferior certificada aqui (acima de CLAIMED)."""
-    return bool(c["best"].get("beats_published")) or c["certification"]["lb"]["state"] != "CLAIMED"
+    publicada, ou cota inferior certificada aqui (acima de CLAIMED).
+
+    A cota de esfera instanciada em lote (tools/certificar/inferiores.py, `construcao` "cota de
+    esfera") sobe o estado de ~244 inferiores sem mudar intervalo nenhum: conta nos estados, não
+    vira destaque (senão a lista viraria 244 linhas "K = 1 → K = 1")."""
+    lb = c["certification"]["lb"]
+    em_lote = (lb.get("provenance") or {}).get("construcao") == "cota de esfera"
+    return bool(c["best"].get("beats_published")) or (lb["state"] != "CLAIMED" and not em_lote)
 
 
 def destaques(cells: list[dict]) -> list[dict]:

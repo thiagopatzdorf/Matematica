@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-10-07T14:03:57+00:00",
-  "commit": "1964d8b2c5023b24060b5abe3424973d076a5aa5",
+  "gerado_em": "2026-12-16T00:48:35+00:00",
+  "commit": "080a818c39e01dcb0b0140ee764dad339c359444",
   "versao": "0.10.0",
   "doi": "10.5281/zenodo.23214556",
   "doi_da_versao": "0.10.0",
@@ -17,10 +17,10 @@
     "INDEPENDENTLY_REPRODUCED": 121
   },
   "inferiores_por_estado": {
-    "CLAIMED": 1138,
+    "CLAIMED": 894,
     "WITNESS_CHECKED": 0,
     "CERTIFICATE_VERIFIED": 5,
-    "FORMALIZED": 2,
+    "FORMALIZED": 246,
     "INDEPENDENTLY_REPRODUCED": 0
   },
   "destaques": [

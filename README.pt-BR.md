@@ -90,12 +90,12 @@ O bloco abaixo é gerado a partir de `ledger/cells.json` e não se edita à mão
 | exatas (cota inferior = superior) | **524** |
 | abertas | **621** |
 | cotas superiores que são teorema do kernel do Lean (FORMALIZED + INDEPENDENTLY_REPRODUCED) | **700** de 1145 (579 + 121) |
-| cotas inferiores por estado (quase todas herdadas da literatura) | CLAIMED 1138 · CERTIFICATE_VERIFIED 5 · FORMALIZED 2 |
+| cotas inferiores por estado (quase todas herdadas da literatura) | CLAIMED 894 · CERTIFICATE_VERIFIED 5 · FORMALIZED 246 |
 | exatas fechadas aqui (o intervalo publicado estava aberto) | **5** (1 com as duas cotas no kernel; 4 com a inferior por certificado verificado fora do Lean) |
 | células com teorema Lean próprio | **110** (12 abaixo da melhor cota superior publicada que achamos) |
 | códigos explícitos em `data/codes/` | **45** (todos passam no verificador C oficial, `tools/verify/check_all.sh`, no CI); 38 são a testemunha atual de uma cota do ledger, sha256 conferido |
 
-Versão 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · ledger atualizado em 2026-10-07. As cotas inferiores **não** estão, em geral, no Lean: só 2 delas são teorema do kernel.
+Versão 0.10.0 · DOI [10.5281/zenodo.23085769](https://doi.org/10.5281/zenodo.23085769) · ledger atualizado em 2026-10-07. As cotas inferiores **não** estão, em geral, no Lean: só 246 delas são teorema do kernel.
 
 ### Destaques
 

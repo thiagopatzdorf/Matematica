@@ -1,0 +1,1957 @@
+{
+ "cells": {
+  "10,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "10,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K10_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "11,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K11_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "12,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K12_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "13,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K13_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "14,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K14_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "15,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K15_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "16,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K16_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "17,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K17_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "18,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K18_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "19,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K19_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,10,10": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_10_10_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,10,5": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_10_5_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,10,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_10_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,10,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_10_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,10,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_10_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,10,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_10_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,11,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_11_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,11,5": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_11_5_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,11,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_11_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,11,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_11_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,11,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_11_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,11,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_11_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,12,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_12_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,12,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_12_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,12,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_12_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,12,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_12_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,12,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_12_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,13,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_13_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,13,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_13_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,13,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_13_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,13,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_13_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,13,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_13_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,14,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_14_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,14,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_14_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,14,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_14_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,14,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_14_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,15,1": {
+   "M": 2048,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_15_1_ge_2048",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,15,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_15_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,15,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_15_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,15,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_15_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,15,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_15_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,16,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_16_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,16,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_16_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,16,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_16_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,17,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_17_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,17,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_17_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,17,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_17_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,18,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_18_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,18,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_18_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,19,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_19_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,19,9": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_19_9_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,2,1": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_2_1_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,20,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_20_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,21,10": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_21_10_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,23,3": {
+   "M": 4096,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_23_3_ge_4096",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,3,1": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_3_1_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,3,2": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_3_2_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,31,1": {
+   "M": 67108864,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_31_1_ge_67108864",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,4,1": {
+   "M": 4,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_4_1_ge_4",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,4,2": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_4_2_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,4,3": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_4_3_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,5,2": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_5_2_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,5,3": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_5_3_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,5,4": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_5_4_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,6,3": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_6_3_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,6,4": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_6_4_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,6,5": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_6_5_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,7,1": {
+   "M": 16,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_7_1_ge_16",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,7,3": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_7_3_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,7,4": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_7_4_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,7,5": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_7_5_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,7,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_7_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,8,4": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_8_4_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,8,5": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_8_5_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,8,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_8_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,8,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_8_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,9,4": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_9_4_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,9,5": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_9_5_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,9,6": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_9_6_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,9,7": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_9_7_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,9,8": {
+   "M": 2,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_9_8_ge_2",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "2,9,9": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K2_9_9_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "20,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K20_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "21,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K21_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,10,6": {
+   "M": 3,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_10_6_ge_3",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,11,2": {
+   "M": 729,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_11_2_ge_729",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,13,1": {
+   "M": 59049,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_13_1_ge_59049",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,13,8": {
+   "M": 3,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_13_8_ge_3",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,4,1": {
+   "M": 9,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_4_1_ge_9",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,4,2": {
+   "M": 3,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_4_2_ge_3",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,7,4": {
+   "M": 3,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_7_4_ge_3",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "3,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K3_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,5,1": {
+   "M": 64,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_5_1_ge_64",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "4,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K4_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,6,1": {
+   "M": 625,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_6_1_ge_625",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "5,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K5_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "6,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K6_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,8,1": {
+   "M": 117649,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_8_1_ge_117649",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "7,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K7_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "8,9,1": {
+   "M": 2097152,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K8_9_1_ge_2097152",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,1,1": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_1_1_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,10,1": {
+   "M": 43046721,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_10_1_ge_43046721",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,2,2": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_2_2_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,3,3": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_3_3_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,4,4": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_4_4_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,5,5": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_5_5_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,6,6": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_6_6_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,7,7": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_7_7_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  },
+  "9,8,8": {
+   "M": 1,
+   "arquivo": "CoveringLean/Inferiores/Esfera.lean",
+   "construcao": "cota de esfera",
+   "declaration": "CoveringInferiores.K9_8_8_ge_1",
+   "lib": "CoveringLean",
+   "sha256_arquivo": "f21dcaf866911c8402f9634495cab0165931e5fe42b110b92ebb0bd169e602b8"
+  }
+ },
+ "descricao": "GERADO por tools/certificar/inferiores.py: células cuja melhor cota inferior publicada é a cota de esfera, com teorema em CoveringLean/Inferiores/Esfera.lean (alvo padrão do lake build). Não edite à mão."
+}
