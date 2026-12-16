@@ -247,7 +247,7 @@ Both reviews conclude that the claim survives, with no gap of high severity; the
 A second pipeline was written from the idea of the minimal fibre alone, without importing or copying any code of the first.
 Its reduction does not enumerate the block vector $t$ (only $\sum_{c_0\ne0}z_c\le M-s^*$), so each class of $K$ is one instance: $11\,496$ instances for $M=15$ ($1$, $27$, $468$ and $11\,000$ for $s^*=2,3,4,5$) and $11\,592$ for $M=16$ ($3$, $31$, $487$ and $11\,071$), the same classes as above.
 The classes are enumerated as multisets of restricted-growth columns with canonical forms over row orderings, checked against Burnside's lemma and against a canonical form computed by nauty on a graph of its own; the same code reproduces the published classifications of the optimal codes for $K_3(5,2)=8$ (one class) and $K_3(6,3)=6$ ($28$ classes).
-Each instance is first refuted on a projected relaxation of $243$ variables, and otherwise on the full $0$--$1$ system with the fibre constraints.
+Each instance is first refuted on a projected relaxation of $3^5$ variables, and otherwise on the full $0$--$1$ system with the fibre constraints.
 For $M=15$ all $11\,496$ instances are refuted by RoundingSat with VeriPB proofs, all checked by VeriPB, and $11\,171$ of them also by CaDiCaL with LRAT proofs checked by \texttt{lrat-check}.
 For $M=16$, $11\,582$ instances are refuted with checked VeriPB proofs; the other $10$, whose proofs exceeded $3$\,GB, are split by the exact fibre sizes of the first coordinates into $106$ leaves, $101$ refuted with checked VeriPB proofs and $5$ by Farkas certificates checked in exact rationals by a checker written from scratch.
 No satisfiable formulation and no code with $15$ or $16$ words appeared.

@@ -442,9 +442,11 @@ def validar_certificado(cid: str, registro: dict) -> None:
         raise SystemExit(f"{cid}: CERTIFICATE_VERIFIED sem proveniência completa: " + "; ".join(erros))
 
 
-def certificar_lb(cel: dict, registro: dict | None) -> dict | None:
+def certificar_lb(cel: dict, registro: dict | None, formal: dict | None = None) -> dict | None:
     pub = cel["published"]["lb"]
     lean = cel["ours_lean"]
+    reg_forte = registro and registro.get("estado") in ESTADOS \
+        and ESTADOS.index(registro["estado"]) >= ESTADOS.index("FORMALIZED")
     if lean and lean.get("exact"):
         v = lean["M"]
         fonte, versao = _fonte_publicada(cel, "lb", v)
@@ -453,6 +455,14 @@ def certificar_lb(cel: dict, registro: dict | None) -> dict | None:
                      lean.get("witness_lean"), None, None,
                      {"declaration": lean["declaration"], "tag": lean.get("tag")},
                      "inexistência provada no kernel; não há certificado fora do Lean")
+    elif formal and pub is not None and formal["M"] == pub["value"] and not reg_forte:
+        # Cota de esfera instanciada em lote (tools/certificar/inferiores.py): teorema gerado
+        # `M ≤ K q n R` sobre `CoveringEsfera.esfera_le_K`; sem certificado fora do Lean.
+        v, estado = formal["M"], "FORMALIZED"
+        fonte, versao = _fonte_publicada(cel, "lb", v)
+        prov = _prov(fonte, versao, formal["arquivo"], formal["sha256_arquivo"], None,
+                     {"declaration": formal["declaration"], "lib": formal.get("lib", "CoveringLean")})
+        prov["construcao"] = formal["construcao"]
     elif registro:
         v, estado = registro["value"], registro["estado"]
         if estado in ESTADOS and ESTADOS.index(estado) >= ESTADOS.index("FORMALIZED") \
@@ -486,9 +496,10 @@ def certificar_lb(cel: dict, registro: dict | None) -> dict | None:
     return {"value": v, "state": estado, "provenance": prov}
 
 
-def certificar(cel: dict, nosso: dict | None, formal: dict | None = None) -> dict:
+def certificar(cel: dict, nosso: dict | None, formal: dict | None = None,
+               formal_lb: dict | None = None) -> dict:
     ub = certificar_ub(cel, formal)
-    lb = certificar_lb(cel, (nosso or {}).get("lb"))
+    lb = certificar_lb(cel, (nosso or {}).get("lb"), formal_lb)
     cel["certification"] = {"ub": ub, "lb": lb, "exact": lb is not None and lb["value"] == ub["value"]}
     return cel
 
@@ -528,7 +539,13 @@ def carregar_formal(caminho: Path = AQUI / "formal_ub.json") -> dict:
     return json.loads(caminho.read_text(encoding="utf-8"))["cells"] if caminho.exists() else {}
 
 
-def construir(fontes: dict, ours: dict, sources: dict, formal: dict | None = None) -> dict:
+def carregar_formal_lb(caminho: Path = AQUI / "formal_lb.json") -> dict:
+    """Cotas inferiores certificadas em lote (gerado por tools/certificar/inferiores.py)."""
+    return carregar_formal(caminho)
+
+
+def construir(fontes: dict, ours: dict, sources: dict, formal: dict | None = None,
+              formal_lb: dict | None = None) -> dict:
     bounds = _json(fontes, "bounds", None)
     if bounds is None:
         raise SystemExit("bounds.json do coldcase não encontrado")
@@ -541,6 +558,7 @@ def construir(fontes: dict, ours: dict, sources: dict, formal: dict | None = Non
     legendas = legendas_keri(bounds)
     nossos = ours.get("cells", {})
     formal = carregar_formal() if formal is None else formal
+    formal_lb = carregar_formal_lb() if formal_lb is None else formal_lb
     cells = []
     vistos = set()
     for e in bounds["entries"]:
@@ -549,7 +567,7 @@ def construir(fontes: dict, ours: dict, sources: dict, formal: dict | None = Non
         vistos.add(k)
         c = montar_celula(e, e.get("lb_updated"), mub.get(k), mlb.get(k), flo.get(k), ev.get(k), lit.get(k),
                           legendas)
-        cells.append(certificar(aplicar_nosso(c, nossos.get(k)), nossos.get(k), formal.get(k)))
+        cells.append(certificar(aplicar_nosso(c, nossos.get(k)), nossos.get(k), formal.get(k), formal_lb.get(k)))
     faltando = sorted(set(nossos) - vistos)
     if faltando:
         raise SystemExit(f"células nossas fora da tabela do Kéri: {faltando}")

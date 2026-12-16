@@ -156,6 +156,21 @@ python3 tools/certificar/gerar.py && lake build CoveringLedger
 python3 ledger/build.py && python3 ledger/cobertura.py
 ```
 
+## Certificação em lote das cotas inferiores que são a cota de esfera
+
+Em 244 células a melhor cota inferior publicada é a própria cota de esfera ⌈q^n / V_q(n,R)⌉ (os
+códigos perfeitos, como K2(23,3) = 4096 e K3(11,2) = 729, e muitas células de valor 1 ou 2).
+`CoveringEsfera.esfera_le_K` (`CoveringLean/EsferaK.lean`) prova a cota para qualquer célula, e
+`tools/certificar/inferiores.py` gera um `CoveringInferiores.K<q>_<n>_<R>_ge_<M> : M ≤ K q n R` por
+célula em `CoveringLean/Inferiores/Esfera.lean` (alvo padrão; o kernel refaz a conta com `decide`) e
+`ledger/formal_lb.json`, que o `build.py` lê: a inferior sobe para `FORMALIZED` (sem segundo
+verificador, como a regra pura das superiores). Essas células não viram destaque no site.
+
+```bash
+python3 tools/certificar/inferiores.py && lake build CoveringLean.Inferiores.Esfera
+python3 ledger/build.py && python3 ledger/cobertura.py
+```
+
 ## Nosso estado em 2026-10-03
 
 | célula | publicado (superior) | Lean | computacional |
